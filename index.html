@@ -528,7 +528,7 @@ section[id],footer[id]{scroll-margin-top:84px}
               <label class="field__label" for="down" data-t="calc.down">المقدم</label>
               <output class="field__val" id="downOut" for="down">20% <small id="downVal">140,000</small></output>
             </div>
-            <input type="range" id="down" min="10" max="50" step="5" value="20">
+            <input type="range" id="down" min="0" max="50" step="5" value="20">
           </div>
 
           <div class="field">
@@ -553,7 +553,7 @@ section[id],footer[id]{scroll-margin-top:84px}
             <div class="calc__row"><span data-t="calc.r3">الزيادة (سعر بيع مؤجل)</span><b class="num" id="rMark">67,200</b></div>
             <div class="calc__row calc__row--sum"><span data-t="calc.r4">الإجمالي</span><b class="num" id="rTotal">767,200</b></div>
           </div>
-          <p class="calc__note" data-t="calc.note">الحساب تقديري للتوضيح. النسب بتتحدد حسب العربية والجهة الممولة، والسعر النهائي بيجي في عرض مكتوب قبل التوقيع.</p>
+          <p class="calc__note" data-t="calc.note">المقدم اختياري: ممكن تخليه صفر وتقسط سعر العربية كله. الحساب تقديري للتوضيح، والنسب بتتحدد حسب العربية والجهة الممولة، والسعر النهائي بيجي في عرض مكتوب قبل التوقيع.</p>
         </div>
       </div>
     </div>
@@ -653,7 +653,7 @@ section[id],footer[id]{scroll-margin-top:84px}
       </details>
       <details>
         <summary data-t="faq.q3">لازم أدفع مقدم؟</summary>
-        <div class="a" data-t="faq.a3">آه. المقدم بيبدأ من حوالي 10%، وكل ما المقدم يزيد القسط يقل والإجمالي يقل معاه.</div>
+        <div class="a" data-t="faq.a3">مش لازم. ممكن تقسط سعر العربية كله من غير مقدم، أو تدفع مقدم وبيقل معاه القسط الشهري والإجمالي.</div>
       </details>
       <details>
         <summary data-t="faq.q4">العربية باسم مين؟</summary>
@@ -774,7 +774,7 @@ const I18N = {
     "calc.price": "سعر العربية كاش", "calc.egp": "ج.م", "calc.down": "المقدم", "calc.term": "مدة التقسيط",
     "calc.monthly": "القسط الشهري", "calc.egp2": "ج.م / شهر",
     "calc.r1": "المقدم", "calc.r2": "المبلغ المقسط", "calc.r3": "الزيادة (سعر بيع مؤجل)", "calc.r4": "الإجمالي",
-    "calc.note": "الحساب تقديري للتوضيح. النسب بتتحدد حسب العربية والجهة الممولة، والسعر النهائي بيجي في عرض مكتوب قبل التوقيع.",
+    "calc.note": "المقدم اختياري: ممكن تخليه صفر وتقسط سعر العربية كله. الحساب تقديري للتوضيح، والنسب بتتحدد حسب العربية والجهة الممولة، والسعر النهائي بيجي في عرض مكتوب قبل التوقيع.",
     "cmp.eyebrow": "03 / الفرق", "cmp.h2": "إيه الفرق بين ده وبين قرض بفايدة؟",
     "cmp.lead": "في الحالتين بتقسط. الفرق إن هنا انت بتشتري العربية بسعر نهائي، مش بتستلف فلوس عليها فايدة.",
     "cmp.h0": "البند", "cmp.col1": "تقسيط إسلامي", "cmp.col2": "قرض بفايدة",
@@ -800,7 +800,7 @@ const I18N = {
     "faq.q2": "السعر بيزيد قد إيه؟",
     "faq.a2": "على حسب المدة والمقدم والجهة الممولة. الحاسبة فوق بتديك رقم تقديري، والسعر النهائي بيجي في عرض مكتوب قبل التوقيع.",
     "faq.q3": "لازم أدفع مقدم؟",
-    "faq.a3": "آه. المقدم بيبدأ من حوالي 10%، وكل ما المقدم يزيد القسط يقل والإجمالي يقل معاه.",
+    "faq.a3": "مش لازم. ممكن تقسط سعر العربية كله من غير مقدم، أو تدفع مقدم وبيقل معاه القسط الشهري والإجمالي.",
     "faq.q4": "العربية باسم مين؟",
     "faq.a4": "العربية بتتنقل ملكيتها للمشتري، والجهة الممولة بتأمّن حقها بضمانات مكتوبة في العقد.",
     "faq.q5": "إيه المستندات المطلوبة؟",
@@ -855,7 +855,7 @@ const I18N = {
     "calc.price": "Car cash price", "calc.egp": "EGP", "calc.down": "Down payment", "calc.term": "Term",
     "calc.monthly": "Monthly installment", "calc.egp2": "EGP / month",
     "calc.r1": "Down payment", "calc.r2": "Amount financed", "calc.r3": "Markup (deferred sale price)", "calc.r4": "Total",
-    "calc.note": "An estimate for illustration. The rate depends on the car and the funder, and the final price comes in writing before you sign.",
+    "calc.note": "The down payment is optional: set it to zero and finance the full price. This is an estimate for illustration; the rate depends on the car and the funder, and the final price comes in writing before you sign.",
     "cmp.eyebrow": "03 / The difference", "cmp.h2": "How is this different from an interest-bearing loan?",
     "cmp.lead": "Both split the cost over time. The difference is that here you buy the car at a final price instead of borrowing money against interest.",
     "cmp.h0": "Item", "cmp.col1": "Islamic installments", "cmp.col2": "Interest-bearing loan",
@@ -880,8 +880,8 @@ const I18N = {
     "faq.a1": "Islamic installment financing means you buy the car at a deferred sale price instead of borrowing money against interest. The markup is calculated once on the financed amount and written into the contract as a final price. There is no interest on the balance and no compounding.",
     "faq.q2": "How much more will I pay?",
     "faq.a2": "It depends on the term, the down payment and the funder. The calculator gives you an estimate, and the final price comes in writing before you sign.",
-    "faq.q3": "Do I need a down payment?",
-    "faq.a3": "Yes. It starts at around 10%, and a larger down payment lowers both the monthly installment and the total.",
+    "faq.q3": "Do I have to pay a down payment?",
+    "faq.a3": "No. You can finance the full price with no down payment at all, or pay one and lower both the monthly installment and the total.",
     "faq.q4": "Whose name is the car in?",
     "faq.a4": "The car is transferred to the buyer, and the funder secures its position with guarantees written into the contract.",
     "faq.q5": "What documents do I need?",
